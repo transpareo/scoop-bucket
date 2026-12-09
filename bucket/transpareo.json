@@ -1,19 +1,19 @@
 {
-    "version": "1.2.1",
+    "version": "2.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/transpareo/transpareo-cli/releases/download/v1.2.1/transpareo_1.2.1_windows_amd64.zip",
+            "url": "https://github.com/transpareo/transpareo-cli/releases/download/v2.0.0/transpareo_2.0.0_windows_amd64.zip",
             "bin": [
                 "transpareo.exe"
             ],
-            "hash": "8d12633de706b24fe4d2e0a95071615d30096a031f4ef29a83d650e8fb173edb"
+            "hash": "1b92e3e08d071762e84c728dd13fc3d8e9d14133aa16d8811ad1cdbf83f3c079"
         },
         "arm64": {
-            "url": "https://github.com/transpareo/transpareo-cli/releases/download/v1.2.1/transpareo_1.2.1_windows_arm64.zip",
+            "url": "https://github.com/transpareo/transpareo-cli/releases/download/v2.0.0/transpareo_2.0.0_windows_arm64.zip",
             "bin": [
                 "transpareo.exe"
             ],
-            "hash": "de7a5deb293824f9181709135cd4130f1e3553a7bd2e2d14eb2534612817587b"
+            "hash": "657625c07cd9b6266ac35d68cec9afc41cf12adb2322a5bb5c8195f732933d1d"
         }
     },
     "homepage": "https://transpareo.com",
